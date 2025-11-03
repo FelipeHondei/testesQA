@@ -10,8 +10,7 @@ def driver():
     options = webdriver.ChromeOptions()
     options.add_argument("--start-maximized")
     options.add_argument("--disable-notifications")
-    # Descomente a linha abaixo para rodar headless
-    # options.add_argument("--headless")
+    options.add_argument("--headless")
     
     # Inicializar driver
     service = Service(ChromeDriverManager().install())
